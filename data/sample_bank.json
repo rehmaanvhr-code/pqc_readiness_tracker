@@ -1,0 +1,17 @@
+{
+  "name": "Sample Bank (fictional)",
+  "as_of_year": 2026.95,
+  "phases": {
+    "build_competency_and_awareness": 0.9,
+    "inventory_cryptographic_assets": 0.55,
+    "assess_risk_and_plan_migration": 0.35,
+    "transition_execution": 0.08,
+    "test_validate_anticipate": 0.0
+  },
+  "critical_systems_migrated": 0.10,
+  "all_systems_migrated": 0.04,
+  "critical_migration_pace_per_year": 0.15,
+  "overall_migration_pace_per_year": 0.08,
+  "vendor_roadmaps_received": 0.30,
+  "crypto_agility_in_new_builds": false
+}

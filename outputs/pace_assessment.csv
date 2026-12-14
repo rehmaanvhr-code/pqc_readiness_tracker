@@ -1,0 +1,5 @@
+scope,benchmark,deadline,projected_finish,years_late,pace_needed_per_year,current_pace_per_year
+critical systems,earliest (NIST deprecation),2030,2033.0,3.0,0.295,0.15
+critical systems,Canada and UK high priority,2031,2033.0,2.0,0.222,0.15
+critical systems,G7 outer bound,2032,2033.0,1.0,0.178,0.15
+all systems,2035 consensus,2035,2039.0,4.0,0.119,0.08

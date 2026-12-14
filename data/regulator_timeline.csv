@@ -1,0 +1,20 @@
+jurisdiction,body,document,published,milestone,target_year,binding_on_banks,source
+Canada,OSFI,Technology Risk Bulletin: Quantum Readiness Phases and Timelines,2026-03,Five readiness phases; cites general expert guidance of all systems by 2035,2035,no,https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/quantum-readiness-phases-timelines
+Canada,OSFI,Letter: OSFI expects institutions to accelerate PQC migration,2026-12-11,Accelerate immediately; no date set; progress assessed through supervision,,supervisory expectation,https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration
+Canada,Canadian Centre for Cyber Security,Roadmap for the migration to PQC for the Government of Canada (ITSM.40.001),2025-06,High priority federal systems migrated,2031,no,https://www.cyber.gc.ca
+Canada,Canadian Centre for Cyber Security,Roadmap for the migration to PQC for the Government of Canada (ITSM.40.001),2025-06,Remaining federal systems migrated,2035,no,https://www.cyber.gc.ca
+United States,White House and OMB,Executive Order 14412 and Memorandum M-26-15,2026-06,Federal high value systems migrated,2031,no,https://www.csis.org/analysis/us-banking-system-ready-post-quantum-future
+United States,NIST,IR 8547 Transition to Post Quantum Cryptography Standards (final),2026-10-27,Quantum vulnerable public key algorithms deprecated,2030,no,https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/
+United States,NIST,IR 8547 Transition to Post Quantum Cryptography Standards (final),2026-10-27,Quantum vulnerable public key algorithms disallowed,2035,no,https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/
+United States,NIST,Statement on Implications of Recent Research on Cryptographic Security,2026-12-03,Faster deprecation schedule promised; no new dates yet,,no,https://www.nist.gov/pqc
+United States,NSA,CNSA 2.0,2022,New national security system acquisitions must support quantum resistant algorithms,2027,no,https://thequantuminsider.com
+United States,NSA,Advisory: immediate transition to PQC for national security systems,2026-12-02,Accelerate immediately,,no,https://en.wikipedia.org/wiki/Post-quantum_cryptography
+United States,Federal bank regulators,Guidance on quantum risk,,No migration year named for banks,,no,https://www.csis.org/analysis/us-banking-system-ready-post-quantum-future
+United Kingdom,NCSC,Timelines for migration to post quantum cryptography,2025-03,Discovery complete and initial migration plan built,2028,no,https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+United Kingdom,NCSC,Timelines for migration to post quantum cryptography,2025-03,Highest priority migration done and plan refined,2031,no,https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+United Kingdom,NCSC,Timelines for migration to post quantum cryptography,2025-03,Migration of all systems complete,2035,no,https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+G7,Cyber Expert Group,Statement on a coordinated roadmap for the financial sector,2026-01,Critical financial systems migrated (2030 to 2032),2032,no,https://www.csis.org/analysis/us-banking-system-ready-post-quantum-future
+G7,Cyber Expert Group,Statement on a coordinated roadmap for the financial sector,2026-01,Full migration,2035,no,https://www.csis.org/analysis/us-banking-system-ready-post-quantum-future
+European Union,Member state coordinated roadmap,Coordinated implementation roadmap for the transition to PQC,,High risk use cases migrated,2030,no,https://securityboulevard.com/2026/12/post-quantum-compliance-deadlines-2026-the-only-map-you-need/
+Switzerland,FINMA,Supervisory communication 05/2026,2026-07-09,Survey: 72 percent of 60 institutions had no quantum safe measures planned or in place; no date set,,no,https://www.csis.org/analysis/us-banking-system-ready-post-quantum-future
+Hong Kong,HKMA,Quantum Preparedness Index,2026-07-27,Index announced; no date set,,no,https://www.csis.org/analysis/us-banking-system-ready-post-quantum-future
